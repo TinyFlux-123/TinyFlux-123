@@ -1,16 +1,60 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm TinyFlux 👋</h1>
 
-<!--
-**TinyFlux-123/TinyFlux-123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  Exploring Technology · Building Ideas · Creating Possibilities
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Learning-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI-Exploring-purple?logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/3D-Blender-orange?logo=blender&logoColor=white" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Undergraduate in Chemical Engineering & Technology
+- 📍 Beijing, China
+- 💻 Exploring programming and software development
+- 🤖 Interested in Artificial Intelligence
+- 🎨 Enjoying 3D modeling and digital creativity
+- 🚀 Always curious about new technologies
+
+## 🛠️ What I'm Learning
+
+| Field | Focus |
+|:---|:---|
+| Programming | Python |
+| Artificial Intelligence | AI Applications |
+| 3D Design | Blender |
+| Development Tools | Git & GitHub |
+
+## 📂 Featured Projects
+
+### 🔍 寻物搭子 | Lost & Found
+
+A WeChat Mini Program developed as a university competition project.
+
+- Lost-and-found information publishing
+- Search and category filtering
+- Personal post management
+- Item details and user communication
+- Cloud database integration
+
+## 🌱 Currently Exploring
+
+- Python programming and practical applications
+- Artificial Intelligence and emerging technologies
+- 3D modeling with Blender
+- Programming applications in chemical engineering
+
+## 💡 My Philosophy
+
+> Stay curious. Keep learning. Build something meaningful.
+
+---
+
+<p align="center">
+  Thanks for visiting my little corner of GitHub!
+</p>
